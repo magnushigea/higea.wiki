@@ -1,0 +1,1 @@
+<img width="3750" height="3750" alt="Higea" src="https://github.com/user-attachments/assets/3c1a727e-f06c-4345-b76b-c0f8231cc88b" />
